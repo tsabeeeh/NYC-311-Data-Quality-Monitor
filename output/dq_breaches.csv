@@ -1,0 +1,21 @@
+check_id,check_name,severity,month_key,defect_rate,threshold,failed,status
+D-12,Closed status always has a closed timestamp,high,202501,0.3018,0.25,1051,WARN
+D-12,Closed status always has a closed timestamp,high,202502,0.3242,0.25,828,WARN
+D-12,Closed status always has a closed timestamp,high,202503,0.5802,0.25,1632,FAIL
+D-12,Closed status always has a closed timestamp,high,202504,0.7594,0.25,2070,FAIL
+D-14,Closed timestamp is never earlier than created,high,202502,0.0505,0.03,129,FAIL
+D-14,Closed timestamp is never earlier than created,high,202503,0.0483,0.03,136,FAIL
+D-14,Closed timestamp is never earlier than created,high,202504,0.0334,0.03,91,WARN
+D-14,Closed timestamp is never earlier than created,high,202511,0.0321,0.03,98,WARN
+D-07,No soft duplicates on type + address + created minute,medium,202501,5.3038,0.5,18470,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202502,5.4769,0.5,13989,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202503,5.2797,0.5,14851,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202504,5.2528,0.5,14319,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202505,4.8419,0.5,14289,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202506,5.5271,0.5,16940,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202507,5.7349,0.5,18119,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202508,5.2326,0.5,15912,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202509,5.7546,0.5,17424,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202510,5.6356,0.5,18975,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202511,5.3684,0.5,16371,FAIL
+D-07,No soft duplicates on type + address + created minute,medium,202512,5.2292,0.5,17369,FAIL

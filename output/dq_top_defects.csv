@@ -1,0 +1,23 @@
+check_id,check_name,dimension,severity,defect_rate,threshold,status,month_key
+D-07,No soft duplicates on type + address + created minute,uniqueness,medium,5.2292,0.5,FAIL,202512
+D-18,Share of the month still open after 180 days,timeliness,medium,1.2846,15.0,PASS,202512
+D-05,Resolution text is populated,completeness,medium,1.014,3.0,PASS,202512
+D-04,Coordinates are populated,completeness,low,0.9688,3.0,PASS,202512
+D-01,Incident ZIP is populated,completeness,high,0.6961,2.0,PASS,202512
+D-22,Closed records carry resolution text,consistency,medium,0.1969,3.0,PASS,202512
+D-13,A closed timestamp only appears on a closed record,consistency,medium,0.1198,0.15,PASS,202512
+D-02,Borough is populated and specific,completeness,high,0.0695,0.5,PASS,202512
+D-20,No new descriptor codes against the January baseline,domain,medium,0.0295,5.0,PASS,202512
+D-17,No closure takes longer than 365 days,timeliness,low,0.0196,1.0,PASS,202512
+D-14,Closed timestamp is never earlier than created,consistency,high,0.0117,0.03,PASS,202512
+D-19,No new problem (complaint type) codes against the January baseline,domain,high,0.0039,0.5,PASS,202512
+D-21,Monthly volume stays within 20% of the previous month,volume,high,0.0027,20.0,PASS,202512
+D-03,Problem detail (descriptor) is populated,completeness,medium,0.0006,1.0,PASS,202512
+D-12,Closed status always has a closed timestamp,consistency,high,0.0003,0.25,PASS,202512
+D-06,Request key is unique within the month,uniqueness,high,0.0,0.0,PASS,202512
+D-08,ZIP is five digits,validity,medium,0.0,0.01,PASS,202512
+D-09,Coordinates fall inside the NYC bounding box,validity,medium,0.0,0.1,PASS,202512
+D-10,Created timestamp is a real timestamp,validity,high,0.0,0.001,PASS,202512
+D-11,Closed timestamp is not in the future,validity,high,0.0,0.0,PASS,202512
+D-15,Council district is a number between 1 and 51,consistency,low,0.0,0.2,PASS,202512
+D-16,Agency code is a known agency,consistency,high,0.0,0.0,PASS,202512

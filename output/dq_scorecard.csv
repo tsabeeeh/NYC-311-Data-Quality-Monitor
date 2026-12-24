@@ -1,0 +1,23 @@
+check_id,dimension,check_name,severity,threshold,months_failed,months_warn,months_pass,avg_defect_rate,worst_defect_rate,last_fail_month
+D-07,uniqueness,No soft duplicates on type + address + created minute,medium,0.5,12.0,0.0,0.0,5.3865,5.7546,202512
+D-12,consistency,Closed status always has a closed timestamp,high,0.25,2.0,2.0,8.0,0.1763,0.7594,202504
+D-14,consistency,Closed timestamp is never earlier than created,high,0.03,2.0,2.0,8.0,0.0258,0.0505,202503
+D-18,timeliness,Share of the month still open after 180 days,medium,15.0,0.0,0.0,12.0,1.4579,2.1243,
+D-04,completeness,Coordinates are populated,low,3.0,0.0,0.0,12.0,1.3885,1.7651,
+D-05,completeness,Resolution text is populated,medium,3.0,0.0,0.0,12.0,1.0533,1.8726,
+D-01,completeness,Incident ZIP is populated,high,2.0,0.0,0.0,12.0,0.8237,0.9615,
+D-22,consistency,Closed records carry resolution text,medium,3.0,0.0,0.0,12.0,0.281,0.4094,
+D-03,completeness,Problem detail (descriptor) is populated,medium,1.0,0.0,0.0,12.0,0.2432,0.9897,
+D-17,timeliness,No closure takes longer than 365 days,low,1.0,0.0,0.0,12.0,0.2279,0.5279,
+D-13,consistency,A closed timestamp only appears on a closed record,medium,0.15,0.0,0.0,12.0,0.0948,0.1198,
+D-02,completeness,Borough is populated and specific,high,0.5,0.0,0.0,12.0,0.0717,0.0894,
+D-20,domain,No new descriptor codes against the January baseline,medium,5.0,0.0,0.0,12.0,0.0327,0.0443,
+D-19,domain,No new problem (complaint type) codes against the January baseline,high,0.5,0.0,0.0,12.0,0.0028,0.0043,
+D-21,volume,Monthly volume stays within 20% of the previous month,high,20.0,0.0,0.0,12.0,0.0025,0.0106,
+D-08,validity,ZIP is five digits,medium,0.01,0.0,0.0,12.0,0.0001,0.0004,
+D-06,uniqueness,Request key is unique within the month,high,0.0,0.0,0.0,12.0,0.0,0.0,
+D-09,validity,Coordinates fall inside the NYC bounding box,medium,0.1,0.0,0.0,12.0,0.0,0.0,
+D-10,validity,Created timestamp is a real timestamp,high,0.001,0.0,0.0,12.0,0.0,0.0,
+D-11,validity,Closed timestamp is not in the future,high,0.0,0.0,0.0,12.0,0.0,0.0,
+D-15,consistency,Council district is a number between 1 and 51,low,0.2,0.0,0.0,12.0,0.0,0.0,
+D-16,consistency,Agency code is a known agency,high,0.0,0.0,0.0,12.0,0.0,0.0,
